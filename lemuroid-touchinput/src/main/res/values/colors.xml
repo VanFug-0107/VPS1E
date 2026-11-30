@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="touch_control_text">#E51919FF</color>
+    <color name="touch_control_normal">#E5191980</color>
+    <color name="touch_control_background">#E51919FF</color>
+    <color name="touch_control_stroke">#E51919FF</color>
+    <color name="touch_control_stroke_light">#E51919FF</color>
+
+    <color name="touch_control_dark_background">#E5191940</color>
+    <color name="touch_control_dark_stroke">#E51919FF</color>
+</resources>

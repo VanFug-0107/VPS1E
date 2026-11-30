@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="surface_elevation_0dp">#E51919</color>
+    <color name="surface_elevation_1dp">#E51919</color>
+    <color name="surface_elevation_2dp">#E51919</color>
+    <color name="surface_elevation_3dp">#E51919</color>
+    <color name="surface_elevation_4dp">#E51919</color>
+    <color name="surface_elevation_6dp">#E51919</color>
+    <color name="surface_elevation_8dp">#E51919</color>
+    <color name="surface_elevation_12dp">#E51919</color>
+    <color name="surface_elevation_16dp">#E51919</color>
+    <color name="surface_elevation_24dp">#E51919</color>
+</resources>
